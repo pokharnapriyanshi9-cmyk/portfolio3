@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Shree Kanifnath Juice Centre</title>
+    <!-- Links are the same as index.html -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ======================= NAVIGATION BAR ======================= -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="text-warning fs-4">K</span> Kanifnath Juice Centre
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Contact</a></li>
+                    <li class="nav-item ms-lg-3"><button class="btn btn-warning fw-bold" type="button">Order Now</button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ======================= CONTACT BANNER ======================= -->
+    <header class="gradient-bg text-center py-5">
+        <div class="container text-white">
+            <h1 class="display-4 fw-bold mb-2">Contact Us</h1>
+            <p class="lead">We'd love to hear from you. Get in touch with us today!</p>
+        </div>
+    </header>
+
+    <!-- ======================= CONTACT CARDS (Location, Call, Email, Hours) ======================= -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row text-center justify-content-center">
+                
+                <!-- Card 1: Visit Us -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card p-4 border-0 shadow-sm h-100">
+                        <div class="text-warning fs-2 mb-3"><i class="bi bi-geo-alt-fill p-3 rounded-circle" style="background-color: rgba(255, 152, 0, 0.1);"></i></div>
+                        <h5 class="fw-bold">Visit Us</h5>
+                        <p class="small text-muted">Shop no. 82, Old Nagardas Road <br> near Andheri East Station, Mumbai, <br> Maharashtra 400069</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Call Us -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card p-4 border-0 shadow-sm h-100">
+                        <div class="text-warning fs-2 mb-3"><i class="bi bi-telephone-fill p-3 rounded-circle" style="background-color: rgba(255, 152, 0, 0.1);"></i></div>
+                        <h5 class="fw-bold">Call Us</h5>
+                        <p class="small text-muted">0222 683 1142</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Email Us -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card p-4 border-0 shadow-sm h-100">
+                        <div class="text-warning fs-2 mb-3"><i class="bi bi-envelope-fill p-3 rounded-circle" style="background-color: rgba(255, 152, 0, 0.1);"></i></div>
+                        <h5 class="fw-bold">Email Us</h5>
+                        <p class="small text-muted">info@kanifnath.com</p>
+                    </div>
+                </div>
+
+                <!-- Card 4: Working Hours -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card p-4 border-0 shadow-sm h-100">
+                        <div class="text-warning fs-2 mb-3"><i class="bi bi-clock-fill p-3 rounded-circle" style="background-color: rgba(255, 152, 0, 0.1);"></i></div>
+                        <h5 class="fw-bold">Working Hours</h5>
+                        <p class="small text-muted">Open Daily <br> Until 11:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================= CONTACT FORM, MAP, AND WHY VISIT US ======================= -->
+    <section class="pb-5">
+        <div class="container">
+            <div class="row">
+                
+                <!-- Column 1: Contact Form -->
+                <div class="col-lg-5 mb-5 mb-lg-0">
+                    <h2 class="fw-bold mb-4">Send Us a Message</h2>
+                    <!-- REMINDER: For a live site, replace 'YOUR_FORMSPREE_URL' with a functional form endpoint -->
+                    <form method="POST" action="YOUR_FORMSPREE_URL">
+                        <div class="mb-3">
+                            <label for="name" class="form-label small">Name *</label>
+                            <input type="text" class="form-control form-control-lg" id="name" placeholder="Your full name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label small">Email *</label>
+                            <input type="email" class="form-control form-control-lg" id="email" placeholder="your.email@example.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label small">Phone Number</label>
+                            <input type="tel" class="form-control form-control-lg" id="phone" placeholder="+91 1234567890">
+                        </div>
+                        <div class="mb-4">
+                            <label for="message" class="form-label small">Message *</label>
+                            <textarea class="form-control form-control-lg" id="message" rows="4" placeholder="Tell us how we can help you..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-warning btn-lg w-100 fw-bold py-3">Send Message</button>
+                    </form>
+                </div>
+                
+                <!-- Column 2: Map and Why Visit Us -->
+                <div class="col-lg-7">
+                    <!-- Google Map Embed (Replace the placeholder URL with your embed code) -->
+                    <div class="ratio ratio-16x9 mb-4 rounded shadow-sm">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.761826071192!2d72.85288217507301!3d19.11796018209867!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c91b1716386d%3A0x882a472c1c9e54d5!2sOld%20Nagardas%20Rd%2C%20Azad%20Nagar%2C%20Andheri%20East%2C%20Mumbai%2C%20Maharashtra%20400069!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                            style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+
+                    <!-- Why Visit Us Section (Styled with the gradient background) -->
+                    <div class="p-4 rounded text-white shadow-lg gradient-bg">
+                        <h4 class="fw-bold mb-3">Why Visit Us?</h4>
+                        <ul class="list-unstyled mb-0">
+                            <li class="d-flex align-items-start mb-2"><i class="bi bi-apple text-white me-2 fs-5"></i>Fresh juices made on the spot</li>
+                            <li class="d-flex align-items-start mb-2"><i class="bi bi-person-check-fill text-white me-2 fs-5"></i>Expert juice makers and nutritionists</li>
+                            <li class="d-flex align-items-start mb-2"><i class="bi bi-house-door-fill text-white me-2 fs-5"></i>Comfortable and clean environment</li>
+                            <li class="d-flex align-items-start"><i class="bi bi-truck text-white me-2 fs-5"></i>Quick service for busy lifestyles</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================= FOOTER (Identical to index.html) ======================= -->
+    <footer class="py-5 bg-dark text-white" id="footer-contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <a class="navbar-brand fw-bold text-white" href="index.html"><span class="text-warning fs-4">K</span> Kanifnath</a>
+                    <p class="mt-2 text-muted small">Authentic fresh juices made with love and the finest ingredients.</p>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-lg-0">
+                    <h6 class="text-warning fw-bold">Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="index.html" class="text-decoration-none text-muted">Home</a></li>
+                        <li><a href="about.html" class="text-decoration-none text-muted">About Us</a></li>
+                        <li><a href="menu.html" class="text-decoration-none text-muted">Products</a></li>
+                        <li><a href="contact.html" class="text-decoration-none text-muted">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4 mb-lg-0">
+                    <h6 class="text-warning fw-bold">Contact Us</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2 text-muted"><i class="bi bi-telephone-fill me-2 text-warning"></i> 02226831142</li>
+                        <li class="mb-2 text-muted"><i class="bi bi-envelope-fill me-2 text-warning"></i> info@kanifnath.com</li>
+                        <li class="mb-2 text-muted"><i class="bi bi-geo-alt-fill me-2 text-warning"></i> Shop no. 82, Old Nagardas Road, near Andheri East Station, Mumbai, MH 400069</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h6 class="text-warning fw-bold">Follow Us</h6>
+                    <div class="fs-4">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center text-muted small pt-4 mt-4 border-top border-secondary">
+                &copy; 2025 Kanifnath Juice Centre. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+/* Custom CSS for Kanifnath Juice Centre */
+
+/* Global Colors - Define variables for easy brand color changes */
+:root {
+    --primary-color: #ff9800; /* Bright Orange/Warning Color */
+    --secondary-color: #fdd835; /* Yellow/Accent Color */
+    --background-light: #fdf5e6; /* Off-white/Creamy background */
+    --text-dark: #333;
+}
+
+/* Base Styles */
+body {
+    background-color: var(--background-light);
+    color: var(--text-dark);
+}
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+a:hover {
+    color: #e68900;
+}
+
+/* Customizing Bootstrap's brand classes */
+.btn-warning, .text-warning {
+    --bs-btn-bg: var(--primary-color);
+    --bs-btn-border-color: var(--primary-color);
+    --bs-btn-hover-bg: #e68900; 
+    --bs-btn-hover-border-color: #e68900;
+    --bs-btn-active-bg: #e68900;
+    --bs-btn-active-border-color: #e68900;
+    color: white !important; 
+}
+.text-warning {
+    color: var(--primary-color) !important;
+}
+
+/* Gradient for CTA and Contact Banner */
+.gradient-bg {
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+}
+
+/* Hero Section Styling */
+.hero-section {
+    /* ***IMPORTANT: Update image path for hero-bg.jpg*** */
+    background: url('images/hero-bg.jpg') no-repeat center center/cover;
+    height: 85vh; 
+    position: relative;
+    z-index: 1; 
+    color: white;
+}
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3); 
+    z-index: -1;
+}
+
+/* Card Styling (for features, products, and contact cards) */
+.card {
+    border-radius: 12px; 
+    border: none;
+    transition: transform 0.3s ease; /* Added hover effect for interactivity */
+}
+.card:hover {
+    transform: translateY(-5px); 
+}
+.product-card .card-img-top {
+    height: 250px; 
+    object-fit: cover; 
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+.text-success {
+    color: var(--primary-color) !important;
+}
+
+/* Footer Styling */
+/* Footer Styling */
+footer {
+    /* Keep this background color as it is, it's a good base */
+    background-color: #333; /* Changed to a dark gray for better contrast */
+    color: #f8f9fa !important; /* Make all default footer text light (white-ish) */
+}
+footer h6 { /* For the titles like "Quick Links", "Contact Us", "Follow Us" */
+    color: var(--primary-color) !important; /* Keep them bright orange */
+}
+footer a {
+    color: #ccc; /* Links will be light gray */
+    text-decoration: none;
+}
+footer a:hover {
+    color: var(--primary-color) !important; /* Hover makes them bright orange */
+}
+footer .text-muted { /* For the smaller text like "Authentic fresh juices..." and copyright */
+    color: #adb5bd !important; /* Slightly darker light gray for contrast with main text */
+}
+footer .list-unstyled li { /* Specifically target list items to ensure icon color is correct */
+    color: #adb5bd !important; /* Ensures the list item text is visible */
+}
+footer .list-unstyled li i { /* Ensure icons are orange */
+    color: var(--primary-color) !important;
+}
